@@ -3,13 +3,13 @@ import { defineConfig } from '@/types/config';
 export default defineConfig({
   manifest: {
     id: '/',
-    name: 'My Blog',
-    short_name: 'My Blog',
-    description: 'My blog description goes here...',
+    name: 'Daily Study',
+    short_name: 'Daily Study',
+    description: 'Daily Study – SSC Stenographer Preparation',
     dir: 'auto',
-    lang: 'en-US',
-    background_color: '#fff',
-    theme_color: '#fff',
+    lang: 'en-IN',
+    background_color: '#FFFFFF',
+    theme_color: '#047857',
     display: 'standalone',
     orientation: 'natural',
     scope: '/',
@@ -37,11 +37,11 @@ export default defineConfig({
 
   // OneSignal is only available if you are using cloudflare workers
   oneSignal: {
-    enabled: false, // To enable OneSignal, set this to true
-    appId: '********-****-****-****-************', // Replace with your OneSignal App Id
+    enabled: false,
+    appId: '********-****-****-****-************',
     allowLocalhostAsSecureOrigin: true,
   },
 
-  // Please replace with your blog url if you are using CDN (JsDelivr)
+  // Blogspot origin for jsDelivr
   origin: 'https://aspirant0505.blogspot.com',
 });
