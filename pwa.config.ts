@@ -11,7 +11,7 @@ export default defineConfig({
     background_color: '#FFFFFF',
     theme_color: '#047857',
     display: 'standalone',
-    orientation: 'natural',
+    orientation: 'any',
     scope: '/',
     start_url: '/?utm_source=homescreen',
     prefer_related_applications: false,
