@@ -7,7 +7,7 @@
   "background_color": "#FFFFFF",
   "theme_color": "#047857",
   "display": "standalone",
-  "orientation": "natural",
+  "orientation": "any",
   "scope": "https://aspirant0505.blogspot.com/",
   "start_url": "https://aspirant0505.blogspot.com/?utm_source=homescreen",
   "id": "/",

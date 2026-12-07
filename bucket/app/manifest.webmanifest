@@ -7,7 +7,7 @@
   "background_color": "#FFFFFF",
   "theme_color": "#047857",
   "display": "standalone",
-  "orientation": "natural",
+  "orientation": "any",
   "scope": "/",
   "start_url": "/?utm_source=homescreen",
   "id": "/",
