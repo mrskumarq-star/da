@@ -1,3 +1,4 @@
+
 import { defineConfig } from '@/types/config';
 
 export default defineConfig({
@@ -5,28 +6,48 @@ export default defineConfig({
     id: '/',
     name: 'Daily Study',
     short_name: 'Daily Study',
-    description: 'Daily Study – SSC Stenographer Preparation',
+    description:
+      'Daily Study – SSC Stenographer preparation, study videos, notes, practice and revision.',
+
     dir: 'auto',
     lang: 'en-IN',
+
     background_color: '#FFFFFF',
     theme_color: '#047857',
+
     display: 'standalone',
+    display_override: ['standalone', 'minimal-ui'],
+
+    // Allow portrait and landscape orientation.
     orientation: 'any',
+
     scope: '/',
     start_url: '/?utm_source=homescreen',
+
     prefer_related_applications: false,
+
+    categories: [
+      'education',
+      'productivity',
+      'books',
+    ],
+
+    launch_handler: {
+      client_mode: 'navigate-existing',
+    },
+
     shortcuts: [
       {
-        name: 'Shortcut 1',
-        short_name: 'Shortcut 1',
-        description: 'Shortcut 1 description goes here...',
-        url: '/search/label/shortcut-1?utm_source=homescreen',
+        name: 'Daily Study Home',
+        short_name: 'Home',
+        description: 'Open Daily Study homepage',
+        url: '/',
       },
       {
-        name: 'Shortcut 2',
-        short_name: 'Shortcut 2',
-        description: 'Shortcut 2 description goes here...',
-        url: '/search/label/shortcut-2?utm_source=homescreen',
+        name: 'Study Videos',
+        short_name: 'Videos',
+        description: 'Open Daily Study Videos',
+        url: '/2026/12/daily-study.html',
       },
     ],
   },
@@ -35,13 +56,11 @@ export default defineConfig({
     logs: true,
   },
 
-  // OneSignal is only available if you are using cloudflare workers
   oneSignal: {
     enabled: false,
     appId: '********-****-****-****-************',
     allowLocalhostAsSecureOrigin: true,
   },
 
-  // Blogspot origin for jsDelivr
   origin: 'https://aspirant0505.blogspot.com',
 });
